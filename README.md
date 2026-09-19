@@ -8,11 +8,11 @@ More specifically, I want to learn/practice:
 - Development/programming of all the components (by hand first, AI assist to improve and learn after).
 - Continued Integration and Deployment.
 
- I chose to create a note taking app because I think it will give me many learning opportunities across all of the above domains. 
+ I chose to create a note taking app because I think it will give me many learning opportunities across all of the above domains. Another benefit I found with this kind of application is that I do not need to initialize it with almost any data to begin (ex. products, inventory, etc.), and notes do not need to conform to a particular structure, so generating test data is much less complicated. 
 
  Easy as it seems, a modern note taking app can be quite complex. There are so many design and architectural questions to consider: Where are the notes stored? In what format? How are they synced between devices? How do you separate user's notes/data (security)? If there is a work off-line option, how do you implement that? How do you handle load? 
 
-I got the idea of creating this app as a learning experience a few years ago. I was thinking of creating a simple REST API service and a WebUI. I was able to create a MVP REST API service pretty quickly, and then moved on to the UI. I am not a web designer, and I only have some web technology knowledge. At the time I decided to use Angular, and started learning it and at the same time implementing the app. I came to find out that Angular has a steep learning curve and was taking too much of my time. I couldn't get the app to do anything useful, or look good, and I put the project to the side soon after.
+I got the idea of creating this app as a learning experience a few years ago. I was thinking of creating a simple REST API service and a WebUI. I was able to create a MVP REST API service pretty quickly, and then moved on to the UI. I am not a web designer, and I only have some web technology knowledge. At the time I decided to use Angular, and started learning it and at the same time implementing the app. I came to find out that Angular has a steep learning curve, and was taking too much of my time. I couldn't get the app to do anything useful, or look good, and I put the project to the side soon after.
 
 Around March of 2026, I came across a post from someone I follow in LinkedIn, about how he used this new tool called Google Stitch and Google AI Studio to create web UIs using prompts. I immediately thought that this could be the solution to get me excited about working on this app again, create something useful, and focus on the things that interest me more. 
 
@@ -28,6 +28,9 @@ Around March of 2026, I came across a post from someone I follow in LinkedIn, ab
 ### DNote (Go)
     - Uses SQLite locally to store notes, and Postgres remotely.
     - Offers its own service for synching notes.
+
+### Obsedian
+    -   Local first. Notes are stored locally, and if the used want to sync them to other devices, the sync process is peer-to-peer.    
 
 
 ## How I am doing it
